@@ -1,0 +1,6 @@
+{
+  "name": "EarnOS Adventure",
+  "description": "A vibrant 3D Mario-style platformer adventure built for @earnos_io with five colorful worlds, mystery boxes, missions, enemies, and epic boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
